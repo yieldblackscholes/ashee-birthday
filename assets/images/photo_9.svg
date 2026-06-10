@@ -1,0 +1,16 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%"   stop-color="#F5F3FF"/>
+      <stop offset="100%" stop-color="#EEF2FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g8)" rx="12"/>
+  <text x="200" y="120" font-size="48" text-anchor="middle">📷</text>
+  <text x="200" y="170" font-size="18" font-family="Georgia,serif"
+        text-anchor="middle" fill="#6B7280">Photo 9 — Memories</text>
+  <text x="200" y="210" font-size="12" font-family="sans-serif"
+        text-anchor="middle" fill="#9CA3AF">Replace with your image</text>
+  <text x="200" y="235" font-size="11" font-family="monospace"
+        text-anchor="middle" fill="#A78BFA">assets/images/photo_9.jpg</text>
+</svg>
